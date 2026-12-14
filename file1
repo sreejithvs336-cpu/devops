@@ -3,4 +3,10 @@ Hello3
 Hello4
 hello5
 hello6
+<<<<<<< HEAD
 hellonew
+=======
+hello
+new
+>>>>>>> dev
+same file1
